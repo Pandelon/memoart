@@ -60,7 +60,10 @@
             "drupal/core-project-message": true,
             "symfony/runtime": true
         },
-        "preferred-install": "dist"
+        "preferred-install": "dist",
+        "platform": {
+            "php": "8.3.37"
+        }
     },
     "extra": {
         "drupal-scaffold": {
