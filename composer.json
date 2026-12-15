@@ -39,7 +39,7 @@
         "drupal/recaptcha": "^3.2",
         "drupal/schema_metatag": "^3.0",
         "drupal/token": "^1.13",
-        "drupal/upgrade_status": "^4.3",
+        "drupal/upgrade_status": "^5.1",
         "drupal/views_slideshow": "^5.0",
         "drupal/webform": "^6.3@beta",
         "drupal/xmlsitemap": "^2.0",

@@ -47,10 +47,6 @@ class ComposerStaticInit46334aeb1380fbc8669b7af5437687d1
         array (
             'mglaman\\PHPStanDrupal\\' => 22,
         ),
-        'd' =>
-        array (
-            'dekor\\' => 6,
-        ),
         'W' =>
         array (
             'Webmozart\\PathUtil\\' => 19,
@@ -199,10 +195,6 @@ class ComposerStaticInit46334aeb1380fbc8669b7af5437687d1
         'mglaman\\PHPStanDrupal\\' =>
         array (
             0 => __DIR__ . '/..' . '/mglaman/phpstan-drupal/src',
-        ),
-        'dekor\\' =>
-        array (
-            0 => __DIR__ . '/..' . '/dekor/php-array-table/src',
         ),
         'Webmozart\\PathUtil\\' =>
         array (
