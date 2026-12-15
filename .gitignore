@@ -71,3 +71,5 @@ web/core/*.md
 **/CHANGELOG.txt
 **/INSTALL.txt
 **/INSTALL*.txt
+# PHP hibanapló (a tárhely írja), nem verziózzuk
+/memofoto.php.error.log
