@@ -1,0 +1,4 @@
+services:
+  Drupal\background_image_formatter\Hook\BackgroundImageFormatterHooks:
+    class: Drupal\background_image_formatter\Hook\BackgroundImageFormatterHooks
+    autowire: true

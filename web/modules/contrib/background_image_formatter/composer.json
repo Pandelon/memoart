@@ -13,6 +13,7 @@
     "issues": "https://www.drupal.org/project/issues/background_image_formatter",
     "source": "http://cgit.drupalcode.org/background_image_formatter"
   },
-  "require": {}
+  "require": {
+    "php": ">=8.1.0"
+  }
 }
-

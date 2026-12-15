@@ -2,6 +2,7 @@
 
 namespace Drupal\background_image_formatter\Plugin\Field\FieldFormatter;
 
+use Drupal\Component\Utility\DeprecationHelper;
 use Drupal\Component\Utility\UrlHelper;
 use Drupal\Core\Entity\EntityInterface;
 use Drupal\Core\Field\Annotation\FieldFormatter;
@@ -41,7 +42,7 @@ class BackgroundImageFormatter extends ImageFormatter {
 
     $element = [];
 
-    $image_styles = image_style_options(FALSE);
+    $image_styles = $this->getImageStyleOptions();
 
     $element['image_style'] = [
       '#title' => $this->t('Image style'),
@@ -119,7 +120,7 @@ class BackgroundImageFormatter extends ImageFormatter {
 
     $summary = [];
 
-    $image_styles = image_style_options(FALSE);
+    $image_styles = $this->getImageStyleOptions();
 
     unset($image_styles['']);
 
@@ -272,6 +273,21 @@ class BackgroundImageFormatter extends ImageFormatter {
     }
 
     return $elements;
+  }
+
+  /**
+   * Gets image style options in a Drupal 12 compatible way.
+   *
+   * @return array
+   *   Image style options.
+   */
+  protected function getImageStyleOptions() {
+    return DeprecationHelper::backwardsCompatibleCall(
+      \Drupal::VERSION,
+      '11.4.0',
+      fn() => \Drupal::service('Drupal\image\ImageDerivativeUtilities')->styleOptions(FALSE),
+      fn() => image_style_options(FALSE)
+    );
   }
 
   /**
