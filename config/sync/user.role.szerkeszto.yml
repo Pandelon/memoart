@@ -17,11 +17,11 @@ dependencies:
   module:
     - block
     - block_content
-    - contact
     - contextual
     - field_ui
     - file
     - filter
+    - google_tag
     - help
     - media
     - metatag
@@ -52,13 +52,13 @@ permissions:
   - 'access shortcuts'
   - 'access taxonomy overview'
   - 'access toolbar'
-  - 'access user contact forms'
   - 'access webform help'
   - 'access webform overview'
   - 'access webform submission user'
   - 'administer block content'
   - 'administer block types'
   - 'administer blocks'
+  - 'administer google_tag_container'
   - 'administer media'
   - 'administer media display'
   - 'administer media fields'
@@ -71,6 +71,7 @@ permissions:
   - 'administer taxonomy'
   - 'administer webform'
   - 'administer webform element access'
+  - 'administer webform overview'
   - 'administer webform submission'
   - 'administer xmlsitemap'
   - 'bypass node access'

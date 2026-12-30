@@ -8,7 +8,7 @@ dependencies:
     - field.field.node.ajanlat.field_titulus
     - node.type.ajanlat
   module:
-    - text
+    - text_with_summary
     - user
 id: node.ajanlat.teaser
 targetEntityType: node

@@ -1,0 +1,22 @@
+uuid: b542389b-1de3-422a-8b9e-e6ff474e5c96
+langcode: hu
+status: true
+dependencies:
+  config:
+    - node.type.ajanlat
+id: node.ajanlat.promote
+field_name: promote
+entity_type: node
+bundle: ajanlat
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,11 +1,11 @@
-uuid: dd12bc4d-d7d3-4ce0-8a87-bb37b4bf145e
+uuid: a85c8506-1f06-41cf-b174-e9f9b9112977
 langcode: hu
 status: false
 dependencies:
   module:
     - node
 _core:
-  default_config_hash: 6GCOQ-jP2RbdbHA5YWQ6bT8CfGbqrBYKOSC_XY4E3ZM
+  default_config_hash: d8wBEm7XvJ6H3S0IneDD9PfTBklPIH7GMpxElVemPf8
 id: node.search_result
 label: 'Keresési eredmény, a keresett szó kiemelve'
 description: ''

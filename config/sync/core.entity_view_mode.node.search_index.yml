@@ -1,11 +1,11 @@
-uuid: 18bbba5a-34c2-4ead-88da-f43d6f86175c
+uuid: 2efdbde2-d193-4e1e-aca0-e5d9906975bf
 langcode: hu
 status: false
 dependencies:
   module:
     - node
 _core:
-  default_config_hash: fVFfJv_GzBRE-wpRHbfD5a3VjnhbEOXG6lvRd3uaccY
+  default_config_hash: r_A0T3aTqGDwLyvoH7wLps-0PM--RHlS8UsiJe_Ac64
 id: node.search_index
 label: 'Keresési index'
 description: ''
