@@ -13,5 +13,5 @@ tags:
   generator: 'Drupal 9'
   robots: 'index, follow'
   description: '[node:summary]'
-  image_src: '[site:url]/sites/default/files/kepek/[node:field_media:0:entity]'
+  image_src: '[node:field_media:0:entity:field_media_image:entity:url]'
   schema_image_object_type: ImageObject
