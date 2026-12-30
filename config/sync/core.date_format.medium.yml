@@ -7,4 +7,4 @@ _core:
 id: medium
 label: 'Alapértelmezett közepes dátum idővel'
 locked: false
-pattern: 'Y. m. d., D – H:i'
+pattern: 'D, j M Y - H:i'

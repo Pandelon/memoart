@@ -1,0 +1,22 @@
+uuid: c8e99fdf-2fab-43db-a5b8-3c891e7dc26a
+langcode: hu
+status: true
+dependencies:
+  config:
+    - node.type.offer
+id: node.offer.promote
+field_name: promote
+entity_type: node
+bundle: offer
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

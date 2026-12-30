@@ -14,10 +14,10 @@ settings:
   default_reset_button_label: Reset
   default_delete_button_label: Delete
   default_form_submit_once: false
-  default_form_open_message: 'This form has not yet been opened to submissions.'
+  default_form_open_message: 'Jelen űrlap még nincs megnyitva beküldések fogadására.'
   default_form_close_message: 'Sorry… This form is closed to new submissions.'
-  default_form_exception_message: 'Unable to display this webform. Please contact the site administrator.'
-  default_form_confidential_message: 'This form is confidential. You must <a href="[site:login-url]/logout?destination=[current-page:url:relative]">Log out</a> to submit it.'
+  default_form_exception_message: 'Ezt az űrlapot nem lehet megjeleníteni. Kérjük, vegye fel a kapcsolatot a webhely adminisztrátorával.'
+  default_form_confidential_message: 'Ez az űrlap névtelen, ezért a beküldéséhez először <a href="[site:login-url]/logout?destination=[current-page:url:relative]">ki kell jelentkezni</a>.'
   default_form_access_denied_message: 'Be kell jelentkezni az űrlap eléréséhez.'
   default_form_disable_remote_addr: false
   default_form_novalidate: false
@@ -29,9 +29,10 @@ settings:
   default_form_submit_back: false
   default_form_details_toggle: true
   default_form_file_limit: ''
+  default_form_file_limit_message: 'Jelen űrlap meghaladta a számára engedélyezett %quota fájlfeltöltési korlátot. El kell távolítani néhány fájlt.'
   default_wizard_prev_button_label: '< Előző'
   default_wizard_next_button_label: 'Következő >'
-  default_wizard_start_label: Kezdet
+  default_wizard_start_label: Kezdete
   default_wizard_confirmation_label: Kész
   default_wizard_toggle_show_label: 'Összes megjelenítése'
   default_wizard_toggle_hide_label: 'Hide all'
@@ -39,17 +40,17 @@ settings:
   default_preview_prev_button_label: '< Előző'
   default_preview_label: Preview
   default_preview_title: '[webform:title]: Preview'
-  default_preview_message: 'Please review your submission. Your submission is not complete until you press the "Submit" button!'
+  default_preview_message: 'Beküldés előtt most még áttekinthetőek az űrlapon megadott adatok, melyek csak a „Beküldés” gombra kattintva kerülnek véglegesítésre.'
   default_draft_button_label: 'Piszkozat mentése'
   default_draft_saved_message: 'A beküldés mentése megtörtént. Későbbi látogatás során a jelenlegi értékeket fogja megjeleníteni.'
-  default_draft_loaded_message: 'A partially-completed form was found. Please complete the remaining portions.'
-  default_draft_pending_single_message: 'You have a pending draft for this webform. <a href="#">Load your pending draft</a>.'
-  default_draft_pending_multiple_message: 'You have pending drafts for this webform. <a href="#">View your pending drafts</a>.'
+  default_draft_loaded_message: 'Egy részlegesen kitöltött űrlap már létezik. Most teljessé tehető a hiányzó adatok megadásával.'
+  default_draft_pending_single_message: 'Jelen felhasználónak már létezik egy piszkozatként mentett beküldése ehhez az űrlaphoz. <a href="#">Várakozó piszkozat betöltése</a>'
+  default_draft_pending_multiple_message: 'Jelen felhasználónak már léteznek piszkozatként mentett beküldései ehhez az űrlaphoz. <a href="#">Várakozó piszkozatok megtekintése</a>'
   default_confirmation_message: '[webform:title] űrlap beküldése megtörtént.'
   default_confirmation_back_label: 'Vissza az űrlaphoz'
   default_confirmation_noindex: true
-  default_limit_total_message: 'No more submissions are permitted.'
-  default_limit_user_message: 'No more submissions are permitted.'
+  default_limit_total_message: 'Többszöri beküldés nem engedélyezett.'
+  default_limit_user_message: 'Többszöri beküldés nem engedélyezett.'
   default_submission_label: '[webform_submission:submitted-to] űrlap #[webform_submission:serial] beküldése'
   default_submission_log: false
   default_submission_views: {  }
@@ -67,11 +68,11 @@ settings:
       - entity.node.webform.user.submissions
   default_results_customize: false
   default_submission_access_denied_message: 'Please login to access this submission.'
-  default_submission_exception_message: 'Unable to process this submission. Please contact the site administrator.'
-  default_submission_locked_message: 'This submission has been locked.'
+  default_submission_exception_message: 'Nem lehet feldolgozni ezt a beküldést. Javasolt felvenni a kapcsolatot a webhely adminisztrátorával.'
+  default_submission_locked_message: 'Ez a beküldés zárolva lett.'
   default_previous_submission_message: 'Jelen felhasználó korábban már beküldte ezt az űrlapot. <a href="#">Megtekintés</a>'
   default_previous_submissions_message: 'Jelen felhasználó korábban már beküldte ezt az űrlapot. <a href="#">Megtekintés</a>'
-  default_autofill_message: 'This submission has been autofilled with your previous submission.'
+  default_autofill_message: 'Ez a beküldés automatikusan ki lett töltve a felhasználó előző beküldése alapján.'
   form_classes: |
     container-inline clearfix
     form--inline clearfix
@@ -186,18 +187,9 @@ mail:
   default_return_path: ''
   default_sender_mail: ''
   default_sender_name: ''
-  default_subject: 'Webform submission from: [webform_submission:source-title]'
-  default_body_text: |
-    Submitted on [webform_submission:created]
-    Submitted by: [webform_submission:user]
-
-    Submitted values are:
-    [webform_submission:values]
-  default_body_html: |
-    <p>Submitted on [webform_submission:created]</p>
-    <p>Submitted by: [webform_submission:user]</p>
-    <p>Submitted values are:</p>
-    [webform_submission:values]
+  default_subject: 'Űrlapbeküldés innen: [webform_submission:source-title]'
+  default_body_text: "Beküldés ideje: [webform_submission:created]\r\nBeküldő felhasználó: [webform_submission:user]\r\n\r\nA beküldött értékek a következők:\r\n[webform_submission:values]\n"
+  default_body_html: "<p>Beküldés ideje: [webform_submission:created]</p>\r\n<p>Beküldő felhasználó: [webform_submission:user]</p>\r\n<p>A beküldött értékek a következők:</p>\r\n[webform_submission:values]\n"
   roles: {  }
 export:
   temp_directory: ''
